@@ -1,11 +1,7 @@
+# Biocrowny QR
 
-  # Execute User Request
+```npm run i```
 
-  This is a code bundle for Execute User Request. The original project is available at https://www.figma.com/design/xA4ouSQ0imn3srvZJ5cBI1/Execute-User-Request.
+```npm run dev```
 
-  ## Running the code
-
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+It's fairly self-explanatory, but you can also run ```npm run build``` to create a production build of the app.
